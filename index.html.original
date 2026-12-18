@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#071b2b"><meta name="description" content="راني هنا - جميع خدماتك ومنتجاتك في مكان واحد">
+<title>راني هنا | Rani Hna</title><link rel="stylesheet" href="/web/styles.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><a class="brand" href="#home"><span class="brand-mark">ر</span><span><b>راني هنا</b><small>RANI HNA</small></span></a><div class="top-search"><input id="globalSearch" placeholder="ابحث عن منتج أو خدمة..." aria-label="بحث"><button id="searchBtn">⌕</button></div><div class="top-actions">
+<button class="icon-btn" id="themeToggle" title="تبديل المظهر" aria-label="تبديل المظهر">☾</button>
+<select id="languageSelect" class="language-select" aria-label="Language"><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option></select>
+<button class="icon-btn" data-page="notifications" title="الإشعارات">♧<i id="notifDot"></i></button><button class="icon-btn" data-page="cart" title="السلة">▱<i id="cartCount">0</i></button><button class="profile-pill" id="accountBtn">دخول / حسابي</button><button class="menu-toggle" id="menuToggle">☰</button></div></header>
+<div class="layout"><aside class="sidebar" id="sidebar"><div class="side-caption">القائمة الرئيسية</div><nav id="mainNav"><a class="nav-link active" href="#home" data-page="home"><span>⌂</span> الرئيسية</a><a class="nav-link" href="#products" data-page="products"><span>▦</span> المنتجات</a><a class="nav-link" href="#stores" data-page="stores"><span>⌖</span> المتاجر والشركات</a><a class="nav-link" href="#repair" data-page="repair"><span>⚒</span> الصيانة</a><a class="nav-link" href="#flexy" data-page="flexy"><span>ϟ</span> فليكسي / تعبئة</a><a class="nav-link" href="#installment" data-page="installment"><span>◷</span> التقسيط</a><a class="nav-link" href="#delivery" data-page="delivery"><span>➤</span> التوصيل</a><a class="nav-link" href="#payments" data-page="payments"><span>▤</span> الدفع</a></nav><div class="side-caption second">حسابك</div><nav><a class="nav-link" href="#orders" data-page="orders"><span>▣</span> طلباتي</a><a class="nav-link" href="#wishlist" data-page="wishlist"><span>♡</span> المفضلة</a><a class="nav-link" href="#profile" data-page="profile"><span>♙</span> الملف الشخصي</a></nav><div class="sidebar-note"><span>✦</span><b>كل خدماتك في مكان واحد</b><small>تسوق، اطلب، وتابع خدماتك بسهولة.</small></div><div class="sidebar-foot">© راني هنا 2026</div></aside>
+<main id="view" class="content"><div class="loading"><span class="spinner"></span> جارٍ تحميل الموقع...</div></main></div>
+<footer class="mobile-nav"><button data-page="home">⌂<small>الرئيسية</small></button><button data-page="products">▦<small>المنتجات</small></button><button data-page="repair">⚒<small>الصيانة</small></button><button data-page="orders">▣<small>طلباتي</small></button><button data-page="profile">♙<small>حسابي</small></button></footer>
+</div><div id="toast" class="toast"></div><div id="modalRoot"></div><script src="/web/app.js"></script><script src="/web/enhancements.js"></script>
+</body></html>
